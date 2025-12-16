@@ -1,0 +1,21 @@
+`timescale 1ns / 1ps
+
+// no used
+module gif_rom (
+    input clk,
+    // 160 * 160 * 18 = 460,800 pixels
+    input [18:0] addr, // 2^19 = 524,288 > 460,800
+    output reg data_out // 0-1, b-w
+);
+    (* rom_style = "block" *) reg rom [0:460799]; // use rom to store gif frames
+
+    initial begin
+        // *** ?????: ???? .mem ??????????? 0 ???? 1 ???????? 460,800 ?????? ***
+        // ??????????? $readmemb ?????????? binary
+        $readmemb("rickroll_bw.mem", rom); 
+    end
+
+    always @(posedge clk) begin
+        data_out <= rom[addr];
+    end
+endmodule

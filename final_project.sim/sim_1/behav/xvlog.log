@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/OpalFolder/KMUTT/vivado/final_project/final_project.srcs/sources_1/new/game_logic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module game_logic
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/OpalFolder/KMUTT/vivado/final_project/final_project.srcs/sources_1/new/vga_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/OpalFolder/KMUTT/vivado/final_project/final_project.srcs/sources_1/new/pixel_renderer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pixel_renderer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/OpalFolder/KMUTT/vivado/final_project/final_project.srcs/sources_1/new/top_module.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_module
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/OpalFolder/KMUTT/vivado/final_project/final_project.sim/sim_1/behav/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

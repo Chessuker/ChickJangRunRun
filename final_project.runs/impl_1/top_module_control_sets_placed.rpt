@@ -1,0 +1,69 @@
+Copyright 1986-2015 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2015.4 (win64) Build 1412921 Wed Nov 18 09:43:45 MST 2015
+| Date         : Thu Dec 11 16:30:46 2025
+| Host         : LAPTOP-QOCHRTAO running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_module_control_sets_placed.rpt
+| Design       : top_module
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++-------------------------------------------------------------------+-------+
+|                               Status                              | Count |
++-------------------------------------------------------------------+-------+
+| Number of unique control sets                                     |    16 |
+| Minimum Number of register sites lost to control set restrictions |    42 |
++-------------------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              36 |           20 |
+| No           | No                    | Yes                    |              11 |            5 |
+| No           | Yes                   | No                     |              45 |           13 |
+| Yes          | No                    | No                     |              12 |            5 |
+| Yes          | No                    | Yes                    |              10 |            3 |
+| Yes          | Yes                   | No                     |             228 |           70 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------+-------------------------------------------+------------------+----------------+
+|  Clock Signal  |          Enable Signal          |              Set/Reset Signal             | Slice Load Count | Bel Load Count |
++----------------+---------------------------------+-------------------------------------------+------------------+----------------+
+|  clk_IBUF_BUFG | KEYBOARD/ps2_unit/n_next        | rst_IBUF                                  |                1 |              4 |
+|  clk_IBUF_BUFG | VGA/last_right_reg              |                                           |                3 |              4 |
+|  clk_IBUF_BUFG | GAME/score[12]_i_2_n_0          | GAME/score[12]_i_1_n_0                    |                3 |              6 |
+|  clk_IBUF_BUFG | GAME/score[13]_i_1_n_0          | rst_IBUF                                  |                3 |              8 |
+|  clk_IBUF_BUFG | KEYBOARD/ps2_unit/rx_done       |                                           |                2 |              8 |
+|  clk_IBUF_BUFG | KEYBOARD/ps2_unit/b_next        | rst_IBUF                                  |                3 |             10 |
+|  clk_IBUF_BUFG | VGA/v_reg                       | rst_IBUF                                  |                3 |             10 |
+|  clk_IBUF_BUFG | GAME/player_screen_x            | rst_IBUF                                  |                5 |             11 |
+|  clk_IBUF_BUFG |                                 | KEYBOARD/ps2_unit/watchdog_reg[0]_i_1_n_0 |                5 |             20 |
+|  clk_IBUF_BUFG | GAME/player_world_y             | rst_IBUF                                  |               14 |             31 |
+|  clk_IBUF_BUFG | GAME/max_world_y                | rst_IBUF                                  |               14 |             31 |
+|  clk_IBUF_BUFG | GAME/target_scroll              | rst_IBUF                                  |                5 |             31 |
+|  clk_IBUF_BUFG | GAME/current_scroll[31]_i_1_n_0 | rst_IBUF                                  |                5 |             32 |
+|  clk_IBUF_BUFG |                                 |                                           |               20 |             36 |
+|  clk_IBUF_BUFG |                                 | rst_IBUF                                  |               13 |             36 |
+|  clk_IBUF_BUFG | VGA/frame_tick                  | rst_IBUF                                  |               17 |             64 |
++----------------+---------------------------------+-------------------------------------------+------------------+----------------+
+
+
